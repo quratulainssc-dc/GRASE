@@ -1,0 +1,194 @@
+{
+  "records": 300,
+  "finish_reasons": {
+    "stop": 300
+  },
+  "repair_cost_usd": 0.0747227085,
+  "delivery_429_events": 9,
+  "tokens": {
+    "prompt_tokens": 548334,
+    "completion_tokens": 350397
+  },
+  "groups": {
+    "natural": {
+      "n_per_arm": 3,
+      "arms": {
+        "regeneration": {
+          "target_corrected": 3,
+          "no_new_error": 3,
+          "all_accurate_evidence_retained": 1,
+          "success": 1,
+          "verifier_pass": 3
+        },
+        "generic_revision": {
+          "target_corrected": 3,
+          "no_new_error": 3,
+          "all_accurate_evidence_retained": 3,
+          "success": 3,
+          "verifier_pass": 3
+        },
+        "rule_specific_revision": {
+          "target_corrected": 3,
+          "no_new_error": 3,
+          "all_accurate_evidence_retained": 3,
+          "success": 3,
+          "verifier_pass": 3
+        }
+      },
+      "specific_minus_generic_success": {
+        "cases": 3,
+        "difference_pp": 0,
+        "specific_only": 0,
+        "generic_only": 0
+      }
+    },
+    "injected": {
+      "n_per_arm": 97,
+      "arms": {
+        "regeneration": {
+          "target_corrected": 97,
+          "no_new_error": 96,
+          "all_accurate_evidence_retained": 74,
+          "success": 73,
+          "verifier_pass": 96
+        },
+        "generic_revision": {
+          "target_corrected": 96,
+          "no_new_error": 92,
+          "all_accurate_evidence_retained": 96,
+          "success": 91,
+          "verifier_pass": 92
+        },
+        "rule_specific_revision": {
+          "target_corrected": 97,
+          "no_new_error": 97,
+          "all_accurate_evidence_retained": 91,
+          "success": 91,
+          "verifier_pass": 97
+        }
+      },
+      "specific_minus_generic_success": {
+        "cases": 97,
+        "difference_pp": 0,
+        "specific_only": 6,
+        "generic_only": 6,
+        "ci95_pp": [
+          -7.216494845360824,
+          7.216494845360824
+        ],
+        "exact_mcnemar_p": 1,
+        "bootstrap_replicates": 10000
+      }
+    },
+    "all": {
+      "n_per_arm": 100,
+      "arms": {
+        "regeneration": {
+          "target_corrected": 100,
+          "no_new_error": 99,
+          "all_accurate_evidence_retained": 75,
+          "success": 74,
+          "verifier_pass": 99
+        },
+        "generic_revision": {
+          "target_corrected": 99,
+          "no_new_error": 95,
+          "all_accurate_evidence_retained": 99,
+          "success": 94,
+          "verifier_pass": 95
+        },
+        "rule_specific_revision": {
+          "target_corrected": 100,
+          "no_new_error": 100,
+          "all_accurate_evidence_retained": 94,
+          "success": 94,
+          "verifier_pass": 100
+        }
+      },
+      "specific_minus_generic_success": {
+        "cases": 100,
+        "difference_pp": 0,
+        "specific_only": 6,
+        "generic_only": 6,
+        "ci95_pp": [
+          -7.000000000000001,
+          7.000000000000001
+        ],
+        "exact_mcnemar_p": 1,
+        "bootstrap_replicates": 10000
+      }
+    }
+  },
+  "injected_by_fault": {
+    "claim_indicator_linkage": {
+      "regeneration": {
+        "cases": 19,
+        "successes": 16
+      },
+      "generic_revision": {
+        "cases": 19,
+        "successes": 19
+      },
+      "rule_specific_revision": {
+        "cases": 19,
+        "successes": 18
+      }
+    },
+    "numerical_values": {
+      "regeneration": {
+        "cases": 20,
+        "successes": 17
+      },
+      "generic_revision": {
+        "cases": 20,
+        "successes": 18
+      },
+      "rule_specific_revision": {
+        "cases": 20,
+        "successes": 20
+      }
+    },
+    "required_limitation": {
+      "regeneration": {
+        "cases": 19,
+        "successes": 15
+      },
+      "generic_revision": {
+        "cases": 19,
+        "successes": 16
+      },
+      "rule_specific_revision": {
+        "cases": 19,
+        "successes": 18
+      }
+    },
+    "summary_vague_wording": {
+      "regeneration": {
+        "cases": 19,
+        "successes": 8
+      },
+      "generic_revision": {
+        "cases": 19,
+        "successes": 18
+      },
+      "rule_specific_revision": {
+        "cases": 19,
+        "successes": 16
+      }
+    },
+    "support_opposition": {
+      "regeneration": {
+        "cases": 20,
+        "successes": 17
+      },
+      "generic_revision": {
+        "cases": 20,
+        "successes": 20
+      },
+      "rule_specific_revision": {
+        "cases": 20,
+        "successes": 19
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model_probability_vs_archive_max": 5.551115123125783e-17,
+  "base_value": 0.05576387792825699,
+  "probability_reconstruction_max": 2.592665008516182e-07,
+  "probability_reconstruction_mean": 5.7219640060364475e-08,
+  "margin_reconstruction_max_against_saved_model_raw_output": 2.508386387489736e-06,
+  "margin_reconstruction_mean_against_saved_model_raw_output": 3.8741132287641623e-07
+}

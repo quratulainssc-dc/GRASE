@@ -1,0 +1,33 @@
+{
+  "natural": 3,
+  "injected": 97,
+  "calls": 300,
+  "seed": 427091,
+  "model": "openai/gpt-oss-120b",
+  "injection_rules": {
+    "numerical_values": 20,
+    "support_opposition": 20,
+    "claim_indicator_linkage": 19,
+    "summary_vague_wording": 19,
+    "required_limitation": 19
+  },
+  "injected_generators": {
+    "qwen/qwen3.6-35b-a3b": 32,
+    "meta-llama/llama-3.3-70b-instruct": 32,
+    "openai/gpt-oss-120b": 33
+  },
+  "packets_shared_with_validation": 11,
+  "duplicated_validation_outputs": 0,
+  "pilot_cases": [
+    "R001",
+    "R002"
+  ],
+  "hashes": {
+    "run_journal_standalone.py": "b6e7c16d0a765fa4501323bdc0d97b1fa0fd64e7b47d16f2c410df6118578fb8",
+    "inputs.jsonl": "d8f9835a96ce009a4e8e9eb9ea86eeb7e0e4526fca14e119fc439adc93e82f41",
+    "first_pass.sqlite3": "621133a3c6442e90735c97421cd940fdad4003c277948a2ad9dec70ac1933f55",
+    "rq2_cases.jsonl": "13cb36cac7d2850e86dff77103cf60021c9706fd97e143fa2ecacc6c737d55b7",
+    "repair_cases.jsonl": "a68a764985c33bd5a5e7c128b12acf2123a0a7c20ecea14af31fde0cb5908ce5",
+    "repair_plan.jsonl": "f3f064803d1c8cec14bc357776195eda348f2a9373eb6baedf1ded58a19f3b6a"
+  }
+}

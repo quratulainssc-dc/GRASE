@@ -1,0 +1,24 @@
+{
+  "random_seed": 42,
+  "development_rows": 940,
+  "number_of_features": 64,
+  "tuning_candidates": 30,
+  "cross_validation": "Stratified five-fold with shuffling",
+  "selection_metric": "Matthews correlation coefficient",
+  "best_parameters": {
+    "colsample_bytree": 0.8540605526676763,
+    "gamma": 1.1028241788611581,
+    "learning_rate": 0.025780065945701022,
+    "max_depth": 3,
+    "min_child_weight": 3,
+    "n_estimators": 412,
+    "reg_alpha": 0.06896221126698386,
+    "reg_lambda": 4.89176967770853,
+    "subsample": 0.8443202840598119
+  },
+  "selected_calibration": "Sigmoid",
+  "selected_threshold": 0.505,
+  "python_version": "3.12.13",
+  "scikit_learn_version": "1.6.1",
+  "xgboost_version": "3.0.5"
+}

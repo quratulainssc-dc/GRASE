@@ -1,0 +1,13 @@
+{
+  "test_rows": 236,
+  "number_of_features": 64,
+  "calibration_method": "Sigmoid",
+  "decision_threshold": 0.505,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 42,
+  "test_based_tuning": false,
+  "threshold_changed_after_test": false,
+  "python_version": "3.12.13",
+  "scikit_learn_version": "1.6.1",
+  "xgboost_version": "3.0.5"
+}

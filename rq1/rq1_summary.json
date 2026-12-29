@@ -1,0 +1,38 @@
+{
+  "meta-llama/llama-3.3-70b-instruct": {
+    "total": 236,
+    "matched": 236,
+    "opposing_available": 168,
+    "selected_coverage": 0.6960663986768275,
+    "accurate_structured_coverage": 0.6960663986768275,
+    "top_three_coverage": 0.7260586472793041,
+    "matched_mean_structured_coverage_gap": 0.0,
+    "selected_opposing": 168,
+    "accurate_structured_opposing": 168,
+    "top_three_opposing": 108
+  },
+  "openai/gpt-oss-120b": {
+    "total": 236,
+    "matched": 235,
+    "opposing_available": 168,
+    "selected_coverage": 0.6967984627267311,
+    "accurate_structured_coverage": 0.6967984627267311,
+    "top_three_coverage": 0.7260586472793041,
+    "matched_mean_structured_coverage_gap": 0.0,
+    "selected_opposing": 167,
+    "accurate_structured_opposing": 167,
+    "top_three_opposing": 108
+  },
+  "qwen/qwen3.6-35b-a3b": {
+    "total": 236,
+    "matched": 236,
+    "opposing_available": 168,
+    "selected_coverage": 0.7134313832429074,
+    "accurate_structured_coverage": 0.7134313832429074,
+    "top_three_coverage": 0.7260586472793041,
+    "matched_mean_structured_coverage_gap": 0.0,
+    "selected_opposing": 149,
+    "accurate_structured_opposing": 149,
+    "top_three_opposing": 108
+  }
+}

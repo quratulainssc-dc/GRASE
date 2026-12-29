@@ -1,0 +1,21 @@
+{
+  "locked_test_researchers": 236,
+  "indicators": 64,
+  "calibration_method": "Sigmoid",
+  "locked_threshold": 0.505,
+  "final_model_class1_predictions": 117,
+  "explanation_model_class1_predictions": 118,
+  "prediction_agreement": 0.961864406779661,
+  "spearman_probability_correlation": 0.9944811329152263,
+  "pearson_probability_correlation": 0.9945540206716863,
+  "cohen_kappa": 0.923728813559322,
+  "fidelity_mcc": 0.923761985728674,
+  "agreement_count": 227,
+  "disagreement_count": 9,
+  "maximum_saved_fresh_shap_difference": 4.440892098500626e-16,
+  "maximum_shap_reconstruction_error": 2.592665008516182e-07,
+  "minimum_prediction_agreement": 0.9,
+  "minimum_spearman_correlation": 0.9,
+  "maximum_reconstruction_error": 1e-05,
+  "overall_fidelity_decision": "PASS"
+}

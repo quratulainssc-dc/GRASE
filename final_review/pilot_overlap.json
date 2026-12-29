@@ -1,0 +1,49 @@
+{
+  "first_pass": {
+    "packets": 221,
+    "eligible_packets": 157,
+    "top_three_opposing_evidence": 101,
+    "by_model": {
+      "meta-llama/llama-3.3-70b-instruct": {
+        "responses": 221,
+        "checker_passes": 219,
+        "opposing_evidence": 157,
+        "mean_attribution_coverage_percent": 69.59800718332126
+      },
+      "openai/gpt-oss-120b": {
+        "responses": 221,
+        "checker_passes": 220,
+        "opposing_evidence": 156,
+        "mean_attribution_coverage_percent": 69.72427682313636
+      },
+      "qwen/qwen3.6-35b-a3b": {
+        "responses": 221,
+        "checker_passes": 221,
+        "opposing_evidence": 139,
+        "mean_attribution_coverage_percent": 71.3963854851246
+      }
+    }
+  },
+  "checker": {
+    "pilot_profiles": 10,
+    "cases_by_group": {
+      "valid": 140,
+      "single": 855,
+      "probe": 114,
+      "combined": 95
+    },
+    "accepted_controls": 140,
+    "exact_single_fault_diagnoses": 855,
+    "exact_combined_fault_diagnoses": 95,
+    "flagged_probes": 0
+  },
+  "repair": {
+    "excluded_inputs": 6,
+    "retained_inputs": 94,
+    "composite_success_by_arm": {
+      "generic_revision": 88,
+      "rule_specific_revision": 88,
+      "regeneration": 70
+    }
+  }
+}

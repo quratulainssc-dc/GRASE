@@ -1,0 +1,131 @@
+{
+  "valid": {
+    "cases": 150,
+    "rejected": 0,
+    "all_expected_labels": 150,
+    "exact_label_set": 150
+  },
+  "single": {
+    "cases": 900,
+    "rejected": 900,
+    "all_expected_labels": 900,
+    "exact_label_set": 900
+  },
+  "combined": {
+    "cases": 100,
+    "rejected": 100,
+    "all_expected_labels": 100,
+    "exact_label_set": 100
+  },
+  "probe": {
+    "cases": 120,
+    "rejected": 0,
+    "all_expected_labels": 0,
+    "exact_label_set": 0
+  },
+  "single_by_rule": {
+    "json_structure": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "researcher_id": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "predicted_profile": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "numerical_values": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "indicator_names": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "claim_indicator_linkage": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "support_opposition": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "percentile_consistency": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "counterfactual_consistency": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "unsupported_causal_language": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "exaggerated_award_claim": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "required_limitation": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "evidence_claim_count": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "summary_indicator_names": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "summary_vague_wording": {
+      "cases": 60,
+      "rejected": 60,
+      "all_expected_labels": 60,
+      "exact_label_set": 60
+    },
+    "shap_direction": {
+      "cases": 60,
+      "rejected": 0,
+      "all_expected_labels": 0,
+      "exact_label_set": 0
+    },
+    "prediction_explanation_agreement": {
+      "cases": 60,
+      "rejected": 0,
+      "all_expected_labels": 0,
+      "exact_label_set": 0
+    }
+  },
+  "clean_control_rejected_for_fault_cases": 0
+}

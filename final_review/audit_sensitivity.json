@@ -1,0 +1,28 @@
+{
+  "template_verifier_counts": {
+    "top_three_pass": 236,
+    "matched_selection_pass": 707
+  },
+  "strict_success_out_of_97": {
+    "regeneration": 64,
+    "generic_revision": 89,
+    "rule_specific_revision": 84
+  },
+  "previous_success_excluded_by_target_retention": {
+    "rule_specific_revision": 7,
+    "regeneration": 9,
+    "generic_revision": 2
+  },
+  "strict_paired_specific_vs_generic": {
+    "cases": 97,
+    "difference_pp": -5.154639175257731,
+    "specific_only": 6,
+    "generic_only": 11,
+    "ci95_pp": [
+      -13.402061855670103,
+      3.0927835051546393
+    ],
+    "exact_mcnemar_p": 0.332305908203125,
+    "bootstrap_replicates": 10000
+  }
+}
